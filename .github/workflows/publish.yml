@@ -31,4 +31,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ghcr.io/metallaxis/byte-assemblers-go-game-engine:latest
+          tags: ghcr.io/byte-assemblers/go-game-engine:latest
